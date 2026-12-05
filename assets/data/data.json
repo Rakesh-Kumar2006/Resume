@@ -8,8 +8,8 @@
   "skills": {
     "frontend": ["HTML", "JavaScript", "React JS"],
     "frameworks": ["CSS3", "Bootstrap", "Tailwind CSS", "Next.js"],
-    "backend": ["PHP"],
-    "database": ["MySQL", "MongoDB"]
+    "backend": ["PHP", "ASP.NET"],
+    "database": ["MySQL", "MongoDB", "MySQL Server"]
   },
 
   "tools": {
